@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these model, code or results, please cite this repository."
+title: "ISSR AiNex: experiments on the Hiwonder AiNex humanoid"
+type: software
+authors:
+  - name: "Indian School of Space and Robotics (ISSR)"
+    website: "https://issr.co.in"
+    city: Visakhapatnam
+    country: IN
+version: 0.1.0
+repository-code: "https://github.com/issr-labs/ISSR-AiNex"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+keywords:
+  - humanoid robot
+  - MuJoCo
+  - AiNex
+  - physical AI
+  - simulation
