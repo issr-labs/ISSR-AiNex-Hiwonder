@@ -77,7 +77,7 @@ mujoco.mj_step(model, data)
   title   = {ISSR AiNex: experiments on the Hiwonder AiNex humanoid},
   year    = {2026},
   version = {0.1.0},
-  url     = {https://github.com/issr-labs/ISSR-AiNex}
+  url     = {https://github.com/issr-labs/ISSR-AiNex-Hiwonder}
 }
 ```
 

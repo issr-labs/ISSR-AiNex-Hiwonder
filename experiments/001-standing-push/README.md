@@ -38,4 +38,4 @@ This is the baseline for balance controllers on this model.
 ## How to cite
 
     Indian School of Space and Robotics (ISSR). Standing push test. ISSR AiNex, experiment 001, 2026.
-    https://github.com/issr-labs/ISSR-AiNex/tree/main/experiments/001-standing-push
+    https://github.com/issr-labs/ISSR-AiNex-Hiwonder/tree/main/experiments/001-standing-push
