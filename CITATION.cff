@@ -8,6 +8,7 @@ authors:
     city: Visakhapatnam
     country: IN
 version: 0.1.0
+date-released: "2026-12-30"
 repository-code: "https://github.com/issr-labs/ISSR-AiNex"
 license:
   - Apache-2.0
