@@ -1,0 +1,549 @@
+{
+ "mujoco": "3.14.0",
+ "hiwonder_urdf": {
+  "same_links": true,
+  "same_joints": true,
+  "links": {
+   "compared": 25,
+   "total_mass_reference_kg": 2.347498410736208,
+   "total_mass_model_kg": 2.347498410736208,
+   "largest_error": {
+    "mass_kg": 0.0,
+    "centre_of_mass_m": 6.377801292205526e-11,
+    "inertia_kg_m2": 3.8846997721473514e-15,
+    "inertia_relative": 1.5908364965211221e-09
+   }
+  },
+  "joints": {
+   "compared": 24,
+   "same_parent": 24,
+   "largest_error": {
+    "axis": 0.0,
+    "origin_m": 6.341212834514696e-11,
+    "frame_rad": 0.0,
+    "limit_rad": 0.0
+   }
+  },
+  "random_poses": {
+   "poses": 2000,
+   "seed": 1,
+   "largest_error": {
+    "link_position_m": 1.7113213274166226e-10,
+    "link_rotation_rad": 0.0,
+    "mass_matrix": 6.861648749190152e-11,
+    "mass_matrix_relative": 3.717327112510708e-11,
+    "gravity_torque_nm": 2.7675467473287085e-10,
+    "velocity_torque_nm": 6.489437875956128e-10
+   },
+   "largest_gravity_torque_nm": 0.5127846905183503
+  }
+ },
+ "imu_and_camera_at_zero": {
+  "imu": {
+   "position_m": 1.2351682731553926e-11,
+   "rotation_rad": 5.438959822042073e-16
+  },
+  "camera": {
+   "position_m": 7.408807083101936e-11,
+   "direction_rad": 0.0
+  }
+ },
+ "mesh_files": {
+  "files": 25,
+  "identical": 25
+ },
+ "second_urdf": {
+  "file": "ainex_v2.urdf",
+  "same_links": true,
+  "same_joints": true,
+  "links": {
+   "compared": 25,
+   "total_mass_reference_kg": 2.347498410736208,
+   "total_mass_model_kg": 2.347498410736208,
+   "largest_error": {
+    "mass_kg": 0.0,
+    "centre_of_mass_m": 6.377801292205526e-11,
+    "inertia_kg_m2": 3.8846997721473514e-15,
+    "inertia_relative": 1.5908364965211221e-09
+   }
+  },
+  "joints": {
+   "compared": 24,
+   "same_parent": 24,
+   "largest_error": {
+    "axis": 0.0,
+    "origin_m": 6.341212834514696e-11,
+    "frame_rad": 0.0
+   }
+  },
+  "random_poses": {
+   "poses": 2000,
+   "seed": 1,
+   "largest_error": {
+    "link_position_m": 1.7113213274166226e-10,
+    "link_rotation_rad": 0.0,
+    "mass_matrix": 6.805069355242388e-11,
+    "mass_matrix_relative": 3.897134876369821e-11,
+    "gravity_torque_nm": 2.846499147501902e-10,
+    "velocity_torque_nm": 8.394276385104149e-10
+   },
+   "largest_gravity_torque_nm": 0.5059328338516947
+  }
+ },
+ "left_right_symmetry_of_urdf": {
+  "hip_yaw": {
+   "mass_left_kg": 0.032,
+   "mass_right_kg": 0.032,
+   "centre_of_mass_difference_mm": 0.00040925970350099653,
+   "inertia_difference_relative": 0.0003755366579611007,
+   "origin_difference_mm": 0.0,
+   "right_angle_for_mirrored_pose": "-1 x left"
+  },
+  "hip_roll": {
+   "mass_left_kg": 0.12,
+   "mass_right_kg": 0.12,
+   "centre_of_mass_difference_mm": 2.1186795912686788e-05,
+   "inertia_difference_relative": 5.730976919426765e-17,
+   "origin_difference_mm": 0.0,
+   "right_angle_for_mirrored_pose": "-1 x left"
+  },
+  "hip_pitch": {
+   "mass_left_kg": 0.1065,
+   "mass_right_kg": 0.1065,
+   "centre_of_mass_difference_mm": 0.0002568772491484862,
+   "inertia_difference_relative": 0.0,
+   "origin_difference_mm": 0.0003988225552976378,
+   "right_angle_for_mirrored_pose": "-1 x left"
+  },
+  "knee": {
+   "mass_left_kg": 0.045,
+   "mass_right_kg": 0.045,
+   "centre_of_mass_difference_mm": 0.0009388642711217507,
+   "inertia_difference_relative": 0.00015807130828326003,
+   "origin_difference_mm": 0.00023181636884128993,
+   "right_angle_for_mirrored_pose": "-1 x left"
+  },
+  "ank_pitch": {
+   "mass_left_kg": 0.12,
+   "mass_right_kg": 0.12,
+   "centre_of_mass_difference_mm": 1.67613419897299e-05,
+   "inertia_difference_relative": 0.0,
+   "origin_difference_mm": 0.00043612310914631076,
+   "right_angle_for_mirrored_pose": "-1 x left"
+  },
+  "ank_roll": {
+   "mass_left_kg": 0.0675,
+   "mass_right_kg": 0.0675,
+   "centre_of_mass_difference_mm": 0.0004924596460581731,
+   "inertia_difference_relative": 0.0,
+   "origin_difference_mm": 0.00039882386889888516,
+   "right_angle_for_mirrored_pose": "-1 x left"
+  },
+  "sho_pitch": {
+   "mass_left_kg": 0.0128,
+   "mass_right_kg": 0.0128,
+   "centre_of_mass_difference_mm": 0.0003640623744567268,
+   "inertia_difference_relative": 0.0,
+   "origin_difference_mm": 6.716044806778927e-05,
+   "right_angle_for_mirrored_pose": "+1 x left"
+  },
+  "sho_roll": {
+   "mass_left_kg": 0.121,
+   "mass_right_kg": 0.121,
+   "centre_of_mass_difference_mm": 0.001046014151321119,
+   "inertia_difference_relative": 8.398543239453496e-18,
+   "origin_difference_mm": 0.001152704015286062,
+   "right_angle_for_mirrored_pose": "-1 x left"
+  },
+  "el_pitch": {
+   "mass_left_kg": 0.045,
+   "mass_right_kg": 0.045,
+   "centre_of_mass_difference_mm": 0.002165707843638654,
+   "inertia_difference_relative": 0.0,
+   "origin_difference_mm": 0.0010617559150827025,
+   "right_angle_for_mirrored_pose": "+1 x left"
+  },
+  "el_yaw": {
+   "mass_left_kg": 0.102,
+   "mass_right_kg": 0.102,
+   "centre_of_mass_difference_mm": 0.003285274174645078,
+   "inertia_difference_relative": 0.0,
+   "origin_difference_mm": 0.003369045633237591,
+   "right_angle_for_mirrored_pose": "-1 x left"
+  },
+  "gripper": {
+   "mass_left_kg": 0.0135,
+   "mass_right_kg": 0.0135,
+   "centre_of_mass_difference_mm": 0.0052733300868277435,
+   "inertia_difference_relative": 0.0,
+   "origin_difference_mm": 0.004886443941723046,
+   "right_angle_for_mirrored_pose": "-1 x left"
+  }
+ },
+ "mirrored_poses": {
+  "poses": 500,
+  "largest_mirror_error_mm": 0.007268542185949348
+ },
+ "joint_ranges_rad": {
+  "l_ank_roll": {
+   "urdf": [
+    -2.09,
+    2.09
+   ],
+   "servo": [
+    -2.094,
+    2.094
+   ],
+   "usable": [
+    -2.09,
+    2.09
+   ],
+   "urdf_range_servo_cannot_reach": 0.0
+  },
+  "r_ank_roll": {
+   "urdf": [
+    -2.09,
+    2.09
+   ],
+   "servo": [
+    -2.094,
+    2.094
+   ],
+   "usable": [
+    -2.09,
+    2.09
+   ],
+   "urdf_range_servo_cannot_reach": 0.0
+  },
+  "l_ank_pitch": {
+   "urdf": [
+    -2.09,
+    2.09
+   ],
+   "servo": [
+    -2.094,
+    2.094
+   ],
+   "usable": [
+    -2.09,
+    2.09
+   ],
+   "urdf_range_servo_cannot_reach": 0.0
+  },
+  "r_ank_pitch": {
+   "urdf": [
+    -2.09,
+    2.09
+   ],
+   "servo": [
+    -2.094,
+    2.094
+   ],
+   "usable": [
+    -2.09,
+    2.09
+   ],
+   "urdf_range_servo_cannot_reach": 0.0
+  },
+  "l_knee": {
+   "urdf": [
+    -2.09,
+    2.09
+   ],
+   "servo": [
+    -1.005,
+    3.183
+   ],
+   "usable": [
+    -1.005,
+    2.09
+   ],
+   "urdf_range_servo_cannot_reach": 1.085
+  },
+  "r_knee": {
+   "urdf": [
+    -2.09,
+    2.09
+   ],
+   "servo": [
+    -3.183,
+    1.005
+   ],
+   "usable": [
+    -2.09,
+    1.005
+   ],
+   "urdf_range_servo_cannot_reach": 1.085
+  },
+  "l_hip_pitch": {
+   "urdf": [
+    -2.09,
+    2.09
+   ],
+   "servo": [
+    -2.094,
+    2.094
+   ],
+   "usable": [
+    -2.09,
+    2.09
+   ],
+   "urdf_range_servo_cannot_reach": 0.0
+  },
+  "r_hip_pitch": {
+   "urdf": [
+    -2.09,
+    2.09
+   ],
+   "servo": [
+    -2.094,
+    2.094
+   ],
+   "usable": [
+    -2.09,
+    2.09
+   ],
+   "urdf_range_servo_cannot_reach": 0.0
+  },
+  "l_hip_roll": {
+   "urdf": [
+    -2.09,
+    2.09
+   ],
+   "servo": [
+    -2.094,
+    2.094
+   ],
+   "usable": [
+    -2.09,
+    2.09
+   ],
+   "urdf_range_servo_cannot_reach": 0.0
+  },
+  "r_hip_roll": {
+   "urdf": [
+    -2.09,
+    2.09
+   ],
+   "servo": [
+    -2.094,
+    2.094
+   ],
+   "usable": [
+    -2.09,
+    2.09
+   ],
+   "urdf_range_servo_cannot_reach": 0.0
+  },
+  "l_hip_yaw": {
+   "urdf": [
+    -2.09,
+    2.09
+   ],
+   "servo": [
+    -2.094,
+    2.094
+   ],
+   "usable": [
+    -2.09,
+    2.09
+   ],
+   "urdf_range_servo_cannot_reach": 0.0
+  },
+  "r_hip_yaw": {
+   "urdf": [
+    -2.09,
+    2.09
+   ],
+   "servo": [
+    -2.094,
+    2.094
+   ],
+   "usable": [
+    -2.09,
+    2.09
+   ],
+   "urdf_range_servo_cannot_reach": 0.0
+  },
+  "l_sho_pitch": {
+   "urdf": [
+    -2.09,
+    2.09
+   ],
+   "servo": [
+    -0.524,
+    3.665
+   ],
+   "usable": [
+    -0.524,
+    2.09
+   ],
+   "urdf_range_servo_cannot_reach": 1.566
+  },
+  "r_sho_pitch": {
+   "urdf": [
+    -2.09,
+    2.09
+   ],
+   "servo": [
+    -0.524,
+    3.665
+   ],
+   "usable": [
+    -0.524,
+    2.09
+   ],
+   "urdf_range_servo_cannot_reach": 1.566
+  },
+  "l_sho_roll": {
+   "urdf": [
+    -2.09,
+    2.09
+   ],
+   "servo": [
+    -2.094,
+    2.094
+   ],
+   "usable": [
+    -2.09,
+    2.09
+   ],
+   "urdf_range_servo_cannot_reach": 0.0
+  },
+  "r_sho_roll": {
+   "urdf": [
+    -2.09,
+    2.09
+   ],
+   "servo": [
+    -2.094,
+    2.094
+   ],
+   "usable": [
+    -2.09,
+    2.09
+   ],
+   "urdf_range_servo_cannot_reach": 0.0
+  },
+  "l_el_pitch": {
+   "urdf": [
+    -2.09,
+    2.09
+   ],
+   "servo": [
+    -2.094,
+    2.094
+   ],
+   "usable": [
+    -2.09,
+    2.09
+   ],
+   "urdf_range_servo_cannot_reach": 0.0
+  },
+  "r_el_pitch": {
+   "urdf": [
+    -2.09,
+    2.09
+   ],
+   "servo": [
+    -2.094,
+    2.094
+   ],
+   "usable": [
+    -2.09,
+    2.09
+   ],
+   "urdf_range_servo_cannot_reach": 0.0
+  },
+  "l_el_yaw": {
+   "urdf": [
+    -2.09,
+    2.09
+   ],
+   "servo": [
+    -2.094,
+    2.094
+   ],
+   "usable": [
+    -2.09,
+    2.09
+   ],
+   "urdf_range_servo_cannot_reach": 0.0
+  },
+  "r_el_yaw": {
+   "urdf": [
+    -2.09,
+    2.09
+   ],
+   "servo": [
+    -2.094,
+    2.094
+   ],
+   "usable": [
+    -2.09,
+    2.09
+   ],
+   "urdf_range_servo_cannot_reach": 0.0
+  },
+  "l_gripper": {
+   "urdf": [
+    -2.09,
+    2.09
+   ],
+   "servo": [
+    -2.094,
+    2.094
+   ],
+   "usable": [
+    -2.09,
+    2.09
+   ],
+   "urdf_range_servo_cannot_reach": 0.0
+  },
+  "r_gripper": {
+   "urdf": [
+    -2.09,
+    2.09
+   ],
+   "servo": [
+    -2.094,
+    2.094
+   ],
+   "usable": [
+    -2.09,
+    2.09
+   ],
+   "urdf_range_servo_cannot_reach": 0.0
+  },
+  "head_pan": {
+   "urdf": [
+    -2.09,
+    2.09
+   ],
+   "servo": [
+    -2.094,
+    2.094
+   ],
+   "usable": [
+    -2.09,
+    2.09
+   ],
+   "urdf_range_servo_cannot_reach": 0.0
+  },
+  "head_tilt": {
+   "urdf": [
+    -2.09,
+    2.09
+   ],
+   "servo": [
+    -2.094,
+    2.094
+   ],
+   "usable": [
+    -2.09,
+    2.09
+   ],
+   "urdf_range_servo_cannot_reach": 0.0
+  }
+ }
+}

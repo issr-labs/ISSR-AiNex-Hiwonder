@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use these model, code or results, please cite this repository."
+message: "If you use this model, code or results, please cite this repository."
 title: "ISSR AiNex: experiments on the Hiwonder AiNex humanoid"
 type: software
 authors:
@@ -7,8 +7,8 @@ authors:
     website: "https://issr.co.in"
     city: Visakhapatnam
     country: IN
-version: 0.1.0
-date-released: "2026-12-30"
+version: 0.2.0
+date-released: "2026-12-31"
 repository-code: "https://github.com/issr-labs/ISSR-AiNex-Hiwonder"
 license:
   - Apache-2.0

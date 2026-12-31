@@ -1,0 +1,133 @@
+{
+ "seed": 4,
+ "seconds": 10.0,
+ "walk": {
+  "stand": {
+   "trials": 12,
+   "falls": 0,
+   "vx": -0.0,
+   "vy": 0.0,
+   "yaw_rate": 0.0,
+   "heading_error_deg": 2.523,
+   "worst_tilt_deg": 0.6
+  },
+  "forward 0.10": {
+   "trials": 12,
+   "falls": 0,
+   "vx": 0.081,
+   "vy": -0.002,
+   "yaw_rate": -0.001,
+   "heading_error_deg": 1.186,
+   "worst_tilt_deg": 0.8
+  },
+  "forward 0.15": {
+   "trials": 12,
+   "falls": 0,
+   "vx": 0.128,
+   "vy": -0.009,
+   "yaw_rate": -0.001,
+   "heading_error_deg": 2.042,
+   "worst_tilt_deg": 1.0
+  },
+  "forward 0.25": {
+   "trials": 12,
+   "falls": 0,
+   "vx": 0.213,
+   "vy": -0.028,
+   "yaw_rate": -0.002,
+   "heading_error_deg": 3.691,
+   "worst_tilt_deg": 0.9
+  },
+  "back 0.10": {
+   "trials": 12,
+   "falls": 0,
+   "vx": -0.062,
+   "vy": -0.003,
+   "yaw_rate": 0.002,
+   "heading_error_deg": 1.349,
+   "worst_tilt_deg": 0.8
+  },
+  "left 0.05": {
+   "trials": 12,
+   "falls": 0,
+   "vx": -0.005,
+   "vy": 0.015,
+   "yaw_rate": 0.0,
+   "heading_error_deg": 0.364,
+   "worst_tilt_deg": 0.9
+  },
+  "right 0.05": {
+   "trials": 12,
+   "falls": 0,
+   "vx": -0.0,
+   "vy": -0.011,
+   "yaw_rate": 0.001,
+   "heading_error_deg": 0.905,
+   "worst_tilt_deg": 1.0
+  },
+  "turn left 0.5": {
+   "trials": 12,
+   "falls": 0,
+   "vx": 0.003,
+   "vy": -0.002,
+   "yaw_rate": 0.299,
+   "heading_error_deg": null,
+   "worst_tilt_deg": 1.3
+  },
+  "turn right 0.5": {
+   "trials": 12,
+   "falls": 0,
+   "vx": 0.001,
+   "vy": -0.001,
+   "yaw_rate": -0.309,
+   "heading_error_deg": null,
+   "worst_tilt_deg": 0.7
+  }
+ },
+ "push": {
+  "standing": {
+   "front": {
+    "survives_N": 9.0,
+    "falls_N": 10.0,
+    "falls_in": "2 of 4 moments"
+   },
+   "back": {
+    "survives_N": 12.0,
+    "falls_N": 13.0,
+    "falls_in": "2 of 4 moments"
+   },
+   "left": {
+    "survives_N": 14.0,
+    "falls_N": 15.0,
+    "falls_in": "4 of 4 moments"
+   },
+   "right": {
+    "survives_N": 13.0,
+    "falls_N": 14.0,
+    "falls_in": "3 of 4 moments"
+   }
+  },
+  "walking": {
+   "front": {
+    "survives_N": 8.0,
+    "falls_N": 9.0,
+    "falls_in": "2 of 4 moments"
+   },
+   "back": {
+    "survives_N": 11.0,
+    "falls_N": 12.0,
+    "falls_in": "1 of 4 moments"
+   },
+   "left": {
+    "survives_N": 10.0,
+    "falls_N": 11.0,
+    "falls_in": "2 of 4 moments"
+   },
+   "right": {
+    "survives_N": 7.0,
+    "falls_N": 8.0,
+    "falls_in": "1 of 4 moments"
+   }
+  }
+ }
+}

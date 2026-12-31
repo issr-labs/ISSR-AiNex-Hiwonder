@@ -1,0 +1,121 @@
+[
+ {
+  "ground": "flat",
+  "value": 0,
+  "trials": 20,
+  "falls": 0,
+  "speed_m_s": 0.127
+ },
+ {
+  "ground": "uphill",
+  "value": 4,
+  "trials": 20,
+  "falls": 0,
+  "speed_m_s": 0.064
+ },
+ {
+  "ground": "uphill",
+  "value": 8,
+  "trials": 20,
+  "falls": 19,
+  "speed_m_s": -0.048
+ },
+ {
+  "ground": "uphill",
+  "value": 12,
+  "trials": 20,
+  "falls": 20,
+  "speed_m_s": null
+ },
+ {
+  "ground": "downhill",
+  "value": 4,
+  "trials": 20,
+  "falls": 0,
+  "speed_m_s": 0.184
+ },
+ {
+  "ground": "downhill",
+  "value": 8,
+  "trials": 20,
+  "falls": 0,
+  "speed_m_s": 0.232
+ },
+ {
+  "ground": "downhill",
+  "value": 12,
+  "trials": 20,
+  "falls": 20,
+  "speed_m_s": null
+ },
+ {
+  "ground": "across",
+  "value": 4,
+  "trials": 20,
+  "falls": 0,
+  "speed_m_s": 0.101
+ },
+ {
+  "ground": "across",
+  "value": 8,
+  "trials": 20,
+  "falls": 0,
+  "speed_m_s": 0.058
+ },
+ {
+  "ground": "across",
+  "value": 12,
+  "trials": 20,
+  "falls": 20,
+  "speed_m_s": null
+ },
+ {
+  "ground": "slippery",
+  "value": 0.2,
+  "trials": 20,
+  "falls": 0,
+  "speed_m_s": 0.124
+ },
+ {
+  "ground": "slippery",
+  "value": 0.1,
+  "trials": 20,
+  "falls": 0,
+  "speed_m_s": 0.123
+ },
+ {
+  "ground": "slippery",
+  "value": 0.05,
+  "trials": 20,
+  "falls": 0,
+  "speed_m_s": 0.119
+ },
+ {
+  "ground": "uneven",
+  "value": 3,
+  "trials": 20,
+  "falls": 0,
+  "speed_m_s": 0.12
+ },
+ {
+  "ground": "uneven",
+  "value": 6,
+  "trials": 20,
+  "falls": 0,
+  "speed_m_s": 0.1
+ },
+ {
+  "ground": "uneven",
+  "value": 9,
+  "trials": 20,
+  "falls": 3,
+  "speed_m_s": 0.075
+ },
+ {
+  "ground": "uneven",
+  "value": 12,
+  "trials": 20,
+  "falls": 8,
+  "speed_m_s": 0.018
+ }
+]

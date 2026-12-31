@@ -1,0 +1,8 @@
+{
+ "mujoco": "3.14.0",
+ "seed": 2,
+ "trials": 36,
+ "in_the_bin": 36,
+ "failures": {},
+ "median_seconds_when_good": 25.1
+}

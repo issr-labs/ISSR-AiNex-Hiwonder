@@ -1,0 +1,27 @@
+{
+ "mujoco": "3.14.0",
+ "seed": 2,
+ "random": {
+  "trials": 60,
+  "on_tray": 60,
+  "on_tray_first_try": 60,
+  "failures": {}
+ },
+ "edge": {
+  "trials": 16,
+  "on_tray": 16,
+  "on_tray_first_try": 13,
+  "failures": {}
+ },
+ "outside": {
+  "trials": 8,
+  "on_tray": 8,
+  "on_tray_first_try": 7,
+  "failures": {}
+ },
+ "camera_error_mm": {
+  "median": 2.6,
+  "worst": 3.2
+ },
+ "peak_arm_servo_load": 0.26
+}

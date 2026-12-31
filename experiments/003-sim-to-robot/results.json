@@ -1,0 +1,3833 @@
+{
+ "reference: simulation as trained": {
+  "setting": {},
+  "runs": 14,
+  "falls": 0,
+  "speed_error": 0.029,
+  "turn_error": 0.188,
+  "drift": 0.029,
+  "at_limit": 0.112,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0002,
+    "yaw": 0.0002,
+    "at_limit": 0.103
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0002,
+    "yaw": 0.0004,
+    "at_limit": 0.104
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1286,
+    "yaw": -0.039,
+    "at_limit": 0.149
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1286,
+    "yaw": -0.0319,
+    "at_limit": 0.148
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.2137,
+    "yaw": -0.0847,
+    "at_limit": 0.154
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.2136,
+    "yaw": -0.0851,
+    "at_limit": 0.155
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0619,
+    "yaw": 0.023,
+    "at_limit": 0.09
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0619,
+    "yaw": 0.023,
+    "at_limit": 0.091
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0051,
+    "yaw": -0.001,
+    "at_limit": 0.1
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0051,
+    "yaw": -0.0014,
+    "at_limit": 0.101
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0038,
+    "yaw": 0.2961,
+    "at_limit": 0.067
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0038,
+    "yaw": 0.2961,
+    "at_limit": 0.068
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1284,
+    "yaw": 0.2268,
+    "at_limit": 0.122
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1282,
+    "yaw": 0.2283,
+    "at_limit": 0.122
+   }
+  ]
+ },
+ "servo: positions rounded to 0.24 deg": {
+  "setting": {
+   "ticks": true
+  },
+  "runs": 14,
+  "falls": 0,
+  "speed_error": 0.029,
+  "turn_error": 0.186,
+  "drift": 0.027,
+  "at_limit": 0.112,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0001,
+    "yaw": -0.0007,
+    "at_limit": 0.1
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0002,
+    "yaw": -0.0,
+    "at_limit": 0.105
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1286,
+    "yaw": -0.0269,
+    "at_limit": 0.146
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1283,
+    "yaw": -0.0367,
+    "at_limit": 0.148
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.2137,
+    "yaw": -0.0845,
+    "at_limit": 0.152
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.2137,
+    "yaw": -0.0802,
+    "at_limit": 0.154
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0621,
+    "yaw": 0.0195,
+    "at_limit": 0.088
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.062,
+    "yaw": 0.0215,
+    "at_limit": 0.089
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0051,
+    "yaw": -0.0013,
+    "at_limit": 0.1
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0051,
+    "yaw": -0.0014,
+    "at_limit": 0.101
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0038,
+    "yaw": 0.2971,
+    "at_limit": 0.069
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.004,
+    "yaw": 0.2972,
+    "at_limit": 0.068
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1285,
+    "yaw": 0.231,
+    "at_limit": 0.124
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1285,
+    "yaw": 0.2305,
+    "at_limit": 0.122
+   }
+  ]
+ },
+ "servo: commands at 50 Hz": {
+  "setting": {
+   "hz": 50
+  },
+  "runs": 14,
+  "falls": 0,
+  "speed_error": 0.033,
+  "turn_error": 0.217,
+  "drift": 0.046,
+  "at_limit": 0.085,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0,
+    "yaw": -0.0005,
+    "at_limit": 0.001
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0,
+    "yaw": -0.0001,
+    "at_limit": 0.0
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1296,
+    "yaw": 0.0064,
+    "at_limit": 0.128
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1248,
+    "yaw": -0.1403,
+    "at_limit": 0.121
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.2094,
+    "yaw": -0.0116,
+    "at_limit": 0.144
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.2105,
+    "yaw": 0.003,
+    "at_limit": 0.147
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0622,
+    "yaw": 0.0817,
+    "at_limit": 0.059
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0622,
+    "yaw": 0.0822,
+    "at_limit": 0.057
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0012,
+    "yaw": -0.0421,
+    "at_limit": 0.079
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.002,
+    "yaw": -0.0927,
+    "at_limit": 0.078
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0041,
+    "yaw": 0.282,
+    "at_limit": 0.076
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0041,
+    "yaw": 0.2811,
+    "at_limit": 0.076
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1206,
+    "yaw": 0.1851,
+    "at_limit": 0.113
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1204,
+    "yaw": 0.185,
+    "at_limit": 0.113
+   }
+  ]
+ },
+ "delay: 10 ms": {
+  "setting": {
+   "delay": 10
+  },
+  "runs": 14,
+  "falls": 0,
+  "speed_error": 0.033,
+  "turn_error": 0.149,
+  "drift": 0.017,
+  "at_limit": 0.1,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0,
+    "yaw": -0.0007,
+    "at_limit": 0.001
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0,
+    "yaw": -0.0002,
+    "at_limit": 0.0
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.125,
+    "yaw": -0.0299,
+    "at_limit": 0.126
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.125,
+    "yaw": -0.0294,
+    "at_limit": 0.126
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.208,
+    "yaw": -0.0467,
+    "at_limit": 0.175
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.2076,
+    "yaw": -0.0476,
+    "at_limit": 0.174
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.062,
+    "yaw": -0.0074,
+    "at_limit": 0.068
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.062,
+    "yaw": -0.0074,
+    "at_limit": 0.067
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0016,
+    "yaw": -0.0027,
+    "at_limit": 0.085
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0016,
+    "yaw": -0.0027,
+    "at_limit": 0.084
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0035,
+    "yaw": 0.3338,
+    "at_limit": 0.1
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0035,
+    "yaw": 0.3338,
+    "at_limit": 0.1
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1253,
+    "yaw": 0.2675,
+    "at_limit": 0.151
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1248,
+    "yaw": 0.2693,
+    "at_limit": 0.149
+   }
+  ]
+ },
+ "delay: 20 ms": {
+  "setting": {
+   "delay": 20
+  },
+  "runs": 14,
+  "falls": 0,
+  "speed_error": 0.032,
+  "turn_error": 0.115,
+  "drift": 0.01,
+  "at_limit": 0.171,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0002,
+    "yaw": -0.0015,
+    "at_limit": 0.097
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0002,
+    "yaw": -0.0015,
+    "at_limit": 0.097
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1268,
+    "yaw": 0.0027,
+    "at_limit": 0.201
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1267,
+    "yaw": 0.0037,
+    "at_limit": 0.198
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.2084,
+    "yaw": -0.0017,
+    "at_limit": 0.227
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.2085,
+    "yaw": -0.0013,
+    "at_limit": 0.227
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0595,
+    "yaw": 0.0073,
+    "at_limit": 0.144
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0594,
+    "yaw": 0.0064,
+    "at_limit": 0.147
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0023,
+    "yaw": 0.0347,
+    "at_limit": 0.172
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0022,
+    "yaw": 0.0347,
+    "at_limit": 0.17
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0036,
+    "yaw": 0.37,
+    "at_limit": 0.147
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0036,
+    "yaw": 0.37,
+    "at_limit": 0.145
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1297,
+    "yaw": 0.3008,
+    "at_limit": 0.215
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1288,
+    "yaw": 0.2984,
+    "at_limit": 0.21
+   }
+  ]
+ },
+ "delay: 40 ms": {
+  "setting": {
+   "delay": 40
+  },
+  "runs": 14,
+  "falls": 1,
+  "speed_error": 0.064,
+  "turn_error": 0.166,
+  "drift": 0.047,
+  "at_limit": 0.351,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0055,
+    "yaw": -0.103,
+    "at_limit": 0.292
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0044,
+    "yaw": -0.0576,
+    "at_limit": 0.279
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0885,
+    "yaw": -0.0924,
+    "at_limit": 0.364
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.086,
+    "yaw": -0.002,
+    "at_limit": 0.366
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": 3.22
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1479,
+    "yaw": -0.0272,
+    "at_limit": 0.396
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.041,
+    "yaw": -0.0131,
+    "at_limit": 0.343
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0458,
+    "yaw": 0.0251,
+    "at_limit": 0.348
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0042,
+    "yaw": -0.0678,
+    "at_limit": 0.342
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0036,
+    "yaw": -0.0311,
+    "at_limit": 0.334
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0017,
+    "yaw": 0.3048,
+    "at_limit": 0.363
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0237,
+    "yaw": 0.2547,
+    "at_limit": 0.354
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0923,
+    "yaw": 0.2344,
+    "at_limit": 0.386
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1036,
+    "yaw": 0.3439,
+    "at_limit": 0.39
+   }
+  ]
+ },
+ "feedback: joint readings at 50 Hz, 20 ms old": {
+  "setting": {
+   "readings": "slow"
+  },
+  "runs": 14,
+  "falls": 0,
+  "speed_error": 0.048,
+  "turn_error": 0.169,
+  "drift": 0.043,
+  "at_limit": 0.257,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0013,
+    "yaw": -0.0034,
+    "at_limit": 0.162
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0012,
+    "yaw": -0.0024,
+    "at_limit": 0.168
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1133,
+    "yaw": 0.0639,
+    "at_limit": 0.312
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1147,
+    "yaw": 0.0927,
+    "at_limit": 0.311
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1746,
+    "yaw": 0.0397,
+    "at_limit": 0.335
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1764,
+    "yaw": 0.0389,
+    "at_limit": 0.339
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0622,
+    "yaw": -0.0462,
+    "at_limit": 0.205
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0645,
+    "yaw": -0.0594,
+    "at_limit": 0.215
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0105,
+    "yaw": 0.0163,
+    "at_limit": 0.223
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0076,
+    "yaw": 0.0701,
+    "at_limit": 0.235
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0016,
+    "yaw": 0.2534,
+    "at_limit": 0.243
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0005,
+    "yaw": 0.3147,
+    "at_limit": 0.243
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1091,
+    "yaw": 0.2407,
+    "at_limit": 0.307
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1045,
+    "yaw": 0.3167,
+    "at_limit": 0.3
+   }
+  ]
+ },
+ "feedback: one leg every 20 ms, in turn": {
+  "setting": {
+   "readings": "legs"
+  },
+  "runs": 14,
+  "falls": 0,
+  "speed_error": 0.032,
+  "turn_error": 0.139,
+  "drift": 0.015,
+  "at_limit": 0.176,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0002,
+    "yaw": -0.0001,
+    "at_limit": 0.089
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0001,
+    "yaw": -0.0024,
+    "at_limit": 0.091
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1274,
+    "yaw": 0.0127,
+    "at_limit": 0.227
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1273,
+    "yaw": 0.0127,
+    "at_limit": 0.227
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.2068,
+    "yaw": -0.0474,
+    "at_limit": 0.243
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.2066,
+    "yaw": -0.0479,
+    "at_limit": 0.243
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0604,
+    "yaw": 0.0117,
+    "at_limit": 0.15
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0589,
+    "yaw": 0.0003,
+    "at_limit": 0.148
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0036,
+    "yaw": 0.0046,
+    "at_limit": 0.157
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0035,
+    "yaw": 0.0055,
+    "at_limit": 0.158
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0019,
+    "yaw": 0.3409,
+    "at_limit": 0.146
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0019,
+    "yaw": 0.3412,
+    "at_limit": 0.148
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1283,
+    "yaw": 0.2764,
+    "at_limit": 0.223
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1273,
+    "yaw": 0.2837,
+    "at_limit": 0.22
+   }
+  ]
+ },
+ "feedback: none: servo model in their place": {
+  "setting": {
+   "readings": "model"
+  },
+  "runs": 14,
+  "falls": 0,
+  "speed_error": 0.044,
+  "turn_error": 0.256,
+  "drift": 0.023,
+  "at_limit": 0.103,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0002,
+    "yaw": -0.0181,
+    "at_limit": 0.084
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0002,
+    "yaw": -0.0174,
+    "at_limit": 0.084
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1097,
+    "yaw": -0.0046,
+    "at_limit": 0.131
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1097,
+    "yaw": -0.0048,
+    "at_limit": 0.132
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1913,
+    "yaw": -0.0336,
+    "at_limit": 0.164
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1913,
+    "yaw": -0.0336,
+    "at_limit": 0.165
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0702,
+    "yaw": -0.0469,
+    "at_limit": 0.076
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0697,
+    "yaw": -0.0513,
+    "at_limit": 0.076
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0105,
+    "yaw": -0.0078,
+    "at_limit": 0.078
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0106,
+    "yaw": -0.0087,
+    "at_limit": 0.079
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0211,
+    "yaw": 0.2037,
+    "at_limit": 0.067
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.021,
+    "yaw": 0.2027,
+    "at_limit": 0.069
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1024,
+    "yaw": 0.1843,
+    "at_limit": 0.118
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1023,
+    "yaw": 0.1852,
+    "at_limit": 0.118
+   }
+  ]
+ },
+ "feedback: none: last command in their place": {
+  "setting": {
+   "readings": "command"
+  },
+  "runs": 14,
+  "falls": 14,
+  "speed_error": null,
+  "turn_error": null,
+  "drift": null,
+  "at_limit": null,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": 0.44
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": 0.42
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": 0.41
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": 0.37
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": 0.39
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": 0.36
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": 0.4
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": 0.4
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": 0.42
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": 0.4
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": 0.39
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": 0.42
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": 0.47
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": 0.4
+   }
+  ]
+ },
+ "armature: 0.004 kg m2": {
+  "setting": {
+   "armature": 0.004
+  },
+  "runs": 14,
+  "falls": 12,
+  "speed_error": 0.294,
+  "turn_error": null,
+  "drift": 0.71,
+  "at_limit": 0.355,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": 1.71
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0089,
+    "yaw": -0.6358,
+    "at_limit": 0.345
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": 5.55
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": 4.75
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.044,
+    "yaw": -0.7841,
+    "at_limit": 0.366
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": 8.34
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": 3.24
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": 1.35
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": 3.03
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": 2.19
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": 5.5
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": 3.59
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": 4.65
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": 1.12
+   }
+  ]
+ },
+ "armature: 0.01 kg m2": {
+  "setting": {
+   "armature": 0.01
+  },
+  "runs": 14,
+  "falls": 0,
+  "speed_error": 0.126,
+  "turn_error": 0.546,
+  "drift": 0.246,
+  "at_limit": 0.318,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0163,
+    "yaw": -0.0852,
+    "at_limit": 0.359
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0144,
+    "yaw": -0.1229,
+    "at_limit": 0.354
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0282,
+    "yaw": -0.2189,
+    "at_limit": 0.316
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0301,
+    "yaw": -0.2771,
+    "at_limit": 0.324
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0727,
+    "yaw": -0.439,
+    "at_limit": 0.338
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0374,
+    "yaw": -0.6223,
+    "at_limit": 0.333
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0555,
+    "yaw": -0.1289,
+    "at_limit": 0.293
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0446,
+    "yaw": -0.223,
+    "at_limit": 0.296
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0196,
+    "yaw": -0.1059,
+    "at_limit": 0.289
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0157,
+    "yaw": -0.2383,
+    "at_limit": 0.297
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0309,
+    "yaw": 0.0172,
+    "at_limit": 0.308
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0286,
+    "yaw": 0.099,
+    "at_limit": 0.297
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0215,
+    "yaw": -0.0296,
+    "at_limit": 0.325
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0024,
+    "yaw": -0.4726,
+    "at_limit": 0.327
+   }
+  ]
+ },
+ "armature: 0.02 kg m2": {
+  "setting": {
+   "armature": 0.02
+  },
+  "runs": 14,
+  "falls": 0,
+  "speed_error": 0.091,
+  "turn_error": 0.32,
+  "drift": 0.108,
+  "at_limit": 0.244,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0027,
+    "yaw": -0.0847,
+    "at_limit": 0.298
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0016,
+    "yaw": -0.0598,
+    "at_limit": 0.289
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0561,
+    "yaw": -0.1449,
+    "at_limit": 0.239
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0625,
+    "yaw": -0.1341,
+    "at_limit": 0.258
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1298,
+    "yaw": -0.3434,
+    "at_limit": 0.264
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1278,
+    "yaw": -0.1859,
+    "at_limit": 0.258
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0416,
+    "yaw": -0.0284,
+    "at_limit": 0.226
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0455,
+    "yaw": -0.0189,
+    "at_limit": 0.232
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.002,
+    "yaw": -0.0492,
+    "at_limit": 0.211
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0077,
+    "yaw": -0.0328,
+    "at_limit": 0.211
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0048,
+    "yaw": 0.2447,
+    "at_limit": 0.221
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0084,
+    "yaw": 0.1519,
+    "at_limit": 0.22
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.053,
+    "yaw": 0.0211,
+    "at_limit": 0.235
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0572,
+    "yaw": 0.1006,
+    "at_limit": 0.26
+   }
+  ]
+ },
+ "armature: 0.05 kg m2": {
+  "setting": {
+   "armature": 0.05
+  },
+  "runs": 14,
+  "falls": 0,
+  "speed_error": 0.037,
+  "turn_error": 0.29,
+  "drift": 0.044,
+  "at_limit": 0.128,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0006,
+    "yaw": 0.0158,
+    "at_limit": 0.223
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0005,
+    "yaw": 0.0124,
+    "at_limit": 0.217
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1201,
+    "yaw": -0.0485,
+    "at_limit": 0.145
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1198,
+    "yaw": -0.0524,
+    "at_limit": 0.145
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.2075,
+    "yaw": -0.1099,
+    "at_limit": 0.14
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.2063,
+    "yaw": -0.126,
+    "at_limit": 0.138
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0521,
+    "yaw": 0.0314,
+    "at_limit": 0.092
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0519,
+    "yaw": 0.0356,
+    "at_limit": 0.093
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0023,
+    "yaw": 0.0046,
+    "at_limit": 0.12
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0019,
+    "yaw": 0.0038,
+    "at_limit": 0.121
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0004,
+    "yaw": 0.2042,
+    "at_limit": 0.072
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0004,
+    "yaw": 0.2018,
+    "at_limit": 0.072
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1219,
+    "yaw": 0.1087,
+    "at_limit": 0.107
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1206,
+    "yaw": 0.1241,
+    "at_limit": 0.11
+   }
+  ]
+ },
+ "armature: 0.15 kg m2": {
+  "setting": {
+   "armature": 0.15
+  },
+  "runs": 14,
+  "falls": 0,
+  "speed_error": 0.025,
+  "turn_error": 0.185,
+  "drift": 0.021,
+  "at_limit": 0.133,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0002,
+    "yaw": -0.0019,
+    "at_limit": 0.045
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0001,
+    "yaw": -0.0017,
+    "at_limit": 0.047
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.129,
+    "yaw": -0.0361,
+    "at_limit": 0.179
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.129,
+    "yaw": -0.0361,
+    "at_limit": 0.178
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.2199,
+    "yaw": -0.0374,
+    "at_limit": 0.18
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.2199,
+    "yaw": -0.0373,
+    "at_limit": 0.179
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0699,
+    "yaw": -0.0283,
+    "at_limit": 0.118
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0699,
+    "yaw": -0.0284,
+    "at_limit": 0.118
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0087,
+    "yaw": 0.0006,
+    "at_limit": 0.134
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0087,
+    "yaw": 0.0011,
+    "at_limit": 0.133
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0092,
+    "yaw": 0.3106,
+    "at_limit": 0.113
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0092,
+    "yaw": 0.3106,
+    "at_limit": 0.113
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.131,
+    "yaw": 0.2199,
+    "at_limit": 0.162
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.131,
+    "yaw": 0.2203,
+    "at_limit": 0.16
+   }
+  ]
+ },
+ "torque: 3.43 N m": {
+  "setting": {
+   "torque": 3.43
+  },
+  "runs": 14,
+  "falls": 0,
+  "speed_error": 0.027,
+  "turn_error": 0.192,
+  "drift": 0.032,
+  "at_limit": 0.155,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0,
+    "yaw": -0.0031,
+    "at_limit": 0.175
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0001,
+    "yaw": -0.0025,
+    "at_limit": 0.178
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1305,
+    "yaw": -0.0603,
+    "at_limit": 0.186
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1305,
+    "yaw": -0.0667,
+    "at_limit": 0.184
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.2161,
+    "yaw": -0.0811,
+    "at_limit": 0.196
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.2159,
+    "yaw": -0.0825,
+    "at_limit": 0.195
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0645,
+    "yaw": 0.0061,
+    "at_limit": 0.124
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0645,
+    "yaw": 0.0065,
+    "at_limit": 0.125
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0063,
+    "yaw": -0.0039,
+    "at_limit": 0.142
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0063,
+    "yaw": -0.0039,
+    "at_limit": 0.141
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0058,
+    "yaw": 0.2998,
+    "at_limit": 0.094
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0058,
+    "yaw": 0.2999,
+    "at_limit": 0.097
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1302,
+    "yaw": 0.2132,
+    "at_limit": 0.166
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1299,
+    "yaw": 0.2174,
+    "at_limit": 0.167
+   }
+  ]
+ },
+ "torque: 2.5 N m": {
+  "setting": {
+   "torque": 2.5
+  },
+  "runs": 14,
+  "falls": 0,
+  "speed_error": 0.023,
+  "turn_error": 0.203,
+  "drift": 0.033,
+  "at_limit": 0.242,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0001,
+    "yaw": -0.0034,
+    "at_limit": 0.234
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0001,
+    "yaw": -0.0032,
+    "at_limit": 0.231
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1337,
+    "yaw": -0.0492,
+    "at_limit": 0.285
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1338,
+    "yaw": -0.053,
+    "at_limit": 0.28
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.2186,
+    "yaw": -0.0802,
+    "at_limit": 0.291
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.218,
+    "yaw": -0.0794,
+    "at_limit": 0.293
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0709,
+    "yaw": 0.0123,
+    "at_limit": 0.2
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.071,
+    "yaw": 0.0105,
+    "at_limit": 0.201
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0087,
+    "yaw": -0.0221,
+    "at_limit": 0.228
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0082,
+    "yaw": -0.0132,
+    "at_limit": 0.243
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0104,
+    "yaw": 0.2968,
+    "at_limit": 0.186
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0103,
+    "yaw": 0.2965,
+    "at_limit": 0.185
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1356,
+    "yaw": 0.1971,
+    "at_limit": 0.27
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1352,
+    "yaw": 0.1982,
+    "at_limit": 0.266
+   }
+  ]
+ },
+ "torque: 2 N m": {
+  "setting": {
+   "torque": 2.0
+  },
+  "runs": 14,
+  "falls": 0,
+  "speed_error": 0.027,
+  "turn_error": 0.21,
+  "drift": 0.025,
+  "at_limit": 0.308,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0,
+    "yaw": -0.0046,
+    "at_limit": 0.258
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0,
+    "yaw": -0.004,
+    "at_limit": 0.256
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1409,
+    "yaw": -0.0093,
+    "at_limit": 0.335
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1409,
+    "yaw": -0.0086,
+    "at_limit": 0.333
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1949,
+    "yaw": -0.0529,
+    "at_limit": 0.362
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1948,
+    "yaw": -0.0881,
+    "at_limit": 0.363
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0734,
+    "yaw": 0.0042,
+    "at_limit": 0.265
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0735,
+    "yaw": 0.0026,
+    "at_limit": 0.265
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0079,
+    "yaw": -0.0377,
+    "at_limit": 0.321
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0078,
+    "yaw": -0.0364,
+    "at_limit": 0.317
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0118,
+    "yaw": 0.2754,
+    "at_limit": 0.269
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0117,
+    "yaw": 0.2756,
+    "at_limit": 0.268
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.134,
+    "yaw": 0.2039,
+    "at_limit": 0.348
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1336,
+    "yaw": 0.2063,
+    "at_limit": 0.348
+   }
+  ]
+ },
+ "torque: 1.5 N m": {
+  "setting": {
+   "torque": 1.5
+  },
+  "runs": 14,
+  "falls": 3,
+  "speed_error": 0.058,
+  "turn_error": 0.25,
+  "drift": 0.039,
+  "at_limit": 0.4,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0001,
+    "yaw": -0.0043,
+    "at_limit": 0.294
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0,
+    "yaw": -0.0032,
+    "at_limit": 0.291
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": 3.25
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0886,
+    "yaw": 0.0059,
+    "at_limit": 0.442
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": 1.82
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": 1.59
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0703,
+    "yaw": -0.0227,
+    "at_limit": 0.375
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.07,
+    "yaw": -0.021,
+    "at_limit": 0.375
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0043,
+    "yaw": -0.1096,
+    "at_limit": 0.419
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0032,
+    "yaw": -0.1057,
+    "at_limit": 0.422
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.004,
+    "yaw": 0.2098,
+    "at_limit": 0.433
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0016,
+    "yaw": 0.1825,
+    "at_limit": 0.431
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0714,
+    "yaw": 0.1844,
+    "at_limit": 0.47
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0607,
+    "yaw": 0.2217,
+    "at_limit": 0.451
+   }
+  ]
+ },
+ "strength: gains and torque at 70%": {
+  "setting": {
+   "strength": 0.7
+  },
+  "runs": 14,
+  "falls": 0,
+  "speed_error": 0.026,
+  "turn_error": 0.194,
+  "drift": 0.024,
+  "at_limit": 0.127,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0001,
+    "yaw": -0.0014,
+    "at_limit": 0.06
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0,
+    "yaw": -0.0014,
+    "at_limit": 0.062
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1276,
+    "yaw": -0.0446,
+    "at_limit": 0.163
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1276,
+    "yaw": -0.0446,
+    "at_limit": 0.162
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.2193,
+    "yaw": -0.0536,
+    "at_limit": 0.172
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.2193,
+    "yaw": -0.0536,
+    "at_limit": 0.172
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0709,
+    "yaw": -0.006,
+    "at_limit": 0.107
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0704,
+    "yaw": -0.0046,
+    "at_limit": 0.118
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0094,
+    "yaw": 0.0145,
+    "at_limit": 0.131
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0094,
+    "yaw": 0.0146,
+    "at_limit": 0.13
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0106,
+    "yaw": 0.2908,
+    "at_limit": 0.1
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0106,
+    "yaw": 0.2908,
+    "at_limit": 0.1
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.13,
+    "yaw": 0.2223,
+    "at_limit": 0.151
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1299,
+    "yaw": 0.2213,
+    "at_limit": 0.151
+   }
+  ]
+ },
+ "friction: 0.3": {
+  "setting": {
+   "friction": 0.3
+  },
+  "runs": 14,
+  "falls": 0,
+  "speed_error": 0.029,
+  "turn_error": 0.162,
+  "drift": 0.042,
+  "at_limit": 0.108,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0041,
+    "yaw": -0.0664,
+    "at_limit": 0.086
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0041,
+    "yaw": -0.066,
+    "at_limit": 0.087
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1289,
+    "yaw": -0.045,
+    "at_limit": 0.146
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1291,
+    "yaw": -0.0393,
+    "at_limit": 0.145
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.2132,
+    "yaw": -0.0681,
+    "at_limit": 0.149
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.2136,
+    "yaw": -0.0689,
+    "at_limit": 0.15
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.061,
+    "yaw": 0.0262,
+    "at_limit": 0.085
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.061,
+    "yaw": 0.0262,
+    "at_limit": 0.085
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0036,
+    "yaw": -0.0075,
+    "at_limit": 0.095
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0036,
+    "yaw": -0.0075,
+    "at_limit": 0.095
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.004,
+    "yaw": 0.3288,
+    "at_limit": 0.068
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.004,
+    "yaw": 0.3288,
+    "at_limit": 0.069
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1305,
+    "yaw": 0.2465,
+    "at_limit": 0.122
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1314,
+    "yaw": 0.2474,
+    "at_limit": 0.123
+   }
+  ]
+ },
+ "friction: 0.5": {
+  "setting": {
+   "friction": 0.5
+  },
+  "runs": 14,
+  "falls": 0,
+  "speed_error": 0.029,
+  "turn_error": 0.178,
+  "drift": 0.031,
+  "at_limit": 0.11,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0006,
+    "yaw": -0.016,
+    "at_limit": 0.093
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0007,
+    "yaw": -0.0158,
+    "at_limit": 0.094
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1287,
+    "yaw": -0.0355,
+    "at_limit": 0.145
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1287,
+    "yaw": -0.0371,
+    "at_limit": 0.145
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.2138,
+    "yaw": -0.0783,
+    "at_limit": 0.151
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.2135,
+    "yaw": -0.0794,
+    "at_limit": 0.152
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.062,
+    "yaw": 0.0243,
+    "at_limit": 0.089
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.062,
+    "yaw": 0.0243,
+    "at_limit": 0.089
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0046,
+    "yaw": -0.0012,
+    "at_limit": 0.1
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0046,
+    "yaw": -0.0012,
+    "at_limit": 0.1
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0043,
+    "yaw": 0.3081,
+    "at_limit": 0.067
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0043,
+    "yaw": 0.3081,
+    "at_limit": 0.068
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1301,
+    "yaw": 0.2353,
+    "at_limit": 0.12
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1302,
+    "yaw": 0.2351,
+    "at_limit": 0.12
+   }
+  ]
+ },
+ "friction: 1.2": {
+  "setting": {
+   "friction": 1.2
+  },
+  "runs": 14,
+  "falls": 0,
+  "speed_error": 0.029,
+  "turn_error": 0.192,
+  "drift": 0.026,
+  "at_limit": 0.114,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0003,
+    "yaw": 0.0027,
+    "at_limit": 0.102
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0003,
+    "yaw": 0.004,
+    "at_limit": 0.105
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1289,
+    "yaw": -0.0388,
+    "at_limit": 0.148
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1287,
+    "yaw": -0.039,
+    "at_limit": 0.148
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.2141,
+    "yaw": -0.0702,
+    "at_limit": 0.16
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.2142,
+    "yaw": -0.0684,
+    "at_limit": 0.16
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0616,
+    "yaw": 0.0226,
+    "at_limit": 0.092
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.062,
+    "yaw": 0.0155,
+    "at_limit": 0.09
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.005,
+    "yaw": -0.0015,
+    "at_limit": 0.101
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.005,
+    "yaw": -0.0015,
+    "at_limit": 0.101
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0037,
+    "yaw": 0.2931,
+    "at_limit": 0.068
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0038,
+    "yaw": 0.2937,
+    "at_limit": 0.069
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1283,
+    "yaw": 0.2236,
+    "at_limit": 0.124
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1285,
+    "yaw": 0.2229,
+    "at_limit": 0.123
+   }
+  ]
+ },
+ "imu: noise 0.2 rad/s and 0.05 g": {
+  "setting": {
+   "imu": 1
+  },
+  "runs": 14,
+  "falls": 0,
+  "speed_error": 0.03,
+  "turn_error": 0.187,
+  "drift": 0.02,
+  "at_limit": 0.128,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0002,
+    "yaw": -0.0021,
+    "at_limit": 0.122
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0002,
+    "yaw": -0.002,
+    "at_limit": 0.119
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1259,
+    "yaw": -0.0322,
+    "at_limit": 0.152
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1279,
+    "yaw": -0.0181,
+    "at_limit": 0.157
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.2123,
+    "yaw": -0.0682,
+    "at_limit": 0.168
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.214,
+    "yaw": -0.0546,
+    "at_limit": 0.173
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0636,
+    "yaw": 0.0066,
+    "at_limit": 0.103
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0625,
+    "yaw": 0.0049,
+    "at_limit": 0.106
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0053,
+    "yaw": -0.0066,
+    "at_limit": 0.11
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0027,
+    "yaw": -0.0023,
+    "at_limit": 0.115
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0046,
+    "yaw": 0.2895,
+    "at_limit": 0.095
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0042,
+    "yaw": 0.303,
+    "at_limit": 0.095
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1274,
+    "yaw": 0.2258,
+    "at_limit": 0.134
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1277,
+    "yaw": 0.2335,
+    "at_limit": 0.136
+   }
+  ]
+ },
+ "imu: noise twice as large": {
+  "setting": {
+   "imu": 2
+  },
+  "runs": 14,
+  "falls": 0,
+  "speed_error": 0.032,
+  "turn_error": 0.189,
+  "drift": 0.011,
+  "at_limit": 0.169,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0001,
+    "yaw": -0.0036,
+    "at_limit": 0.133
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0001,
+    "yaw": -0.0028,
+    "at_limit": 0.137
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1228,
+    "yaw": -0.0148,
+    "at_limit": 0.193
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1266,
+    "yaw": -0.0028,
+    "at_limit": 0.2
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.2098,
+    "yaw": -0.0487,
+    "at_limit": 0.211
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.2123,
+    "yaw": -0.0314,
+    "at_limit": 0.22
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0636,
+    "yaw": 0.0002,
+    "at_limit": 0.143
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0614,
+    "yaw": 0.0019,
+    "at_limit": 0.145
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0054,
+    "yaw": -0.0028,
+    "at_limit": 0.154
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0021,
+    "yaw": -0.0054,
+    "at_limit": 0.157
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0046,
+    "yaw": 0.2856,
+    "at_limit": 0.146
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0039,
+    "yaw": 0.2933,
+    "at_limit": 0.151
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.122,
+    "yaw": 0.2206,
+    "at_limit": 0.188
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1259,
+    "yaw": 0.2453,
+    "at_limit": 0.193
+   }
+  ]
+ },
+ "imu: mounted 3 deg off": {
+  "setting": {
+   "imu_lean": 3
+  },
+  "runs": 14,
+  "falls": 0,
+  "speed_error": 0.049,
+  "turn_error": 0.22,
+  "drift": 0.02,
+  "at_limit": 0.09,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0002,
+    "yaw": -0.0004,
+    "at_limit": 0.056
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0002,
+    "yaw": -0.001,
+    "at_limit": 0.057
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0935,
+    "yaw": 0.0018,
+    "at_limit": 0.128
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0935,
+    "yaw": 0.0018,
+    "at_limit": 0.128
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.186,
+    "yaw": -0.0503,
+    "at_limit": 0.141
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1854,
+    "yaw": -0.0542,
+    "at_limit": 0.142
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0834,
+    "yaw": 0.0132,
+    "at_limit": 0.073
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0834,
+    "yaw": 0.0124,
+    "at_limit": 0.074
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0314,
+    "yaw": -0.0323,
+    "at_limit": 0.077
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0313,
+    "yaw": -0.0299,
+    "at_limit": 0.078
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0335,
+    "yaw": 0.2553,
+    "at_limit": 0.06
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0335,
+    "yaw": 0.2554,
+    "at_limit": 0.061
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0914,
+    "yaw": 0.2055,
+    "at_limit": 0.095
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0914,
+    "yaw": 0.2056,
+    "at_limit": 0.094
+   }
+  ]
+ },
+ "mass: 2.45 kg": {
+  "setting": {
+   "mass": 2.45
+  },
+  "runs": 14,
+  "falls": 0,
+  "speed_error": 0.03,
+  "turn_error": 0.19,
+  "drift": 0.027,
+  "at_limit": 0.112,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0004,
+    "yaw": 0.0037,
+    "at_limit": 0.104
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0002,
+    "yaw": 0.0011,
+    "at_limit": 0.105
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1271,
+    "yaw": -0.0452,
+    "at_limit": 0.142
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1271,
+    "yaw": -0.0451,
+    "at_limit": 0.142
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.2141,
+    "yaw": -0.0695,
+    "at_limit": 0.156
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.2141,
+    "yaw": -0.0693,
+    "at_limit": 0.156
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0625,
+    "yaw": 0.0195,
+    "at_limit": 0.089
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0625,
+    "yaw": 0.0195,
+    "at_limit": 0.09
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0055,
+    "yaw": -0.0006,
+    "at_limit": 0.101
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0055,
+    "yaw": -0.0006,
+    "at_limit": 0.1
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0048,
+    "yaw": 0.2968,
+    "at_limit": 0.067
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0047,
+    "yaw": 0.297,
+    "at_limit": 0.067
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1281,
+    "yaw": 0.2212,
+    "at_limit": 0.124
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1282,
+    "yaw": 0.2236,
+    "at_limit": 0.124
+   }
+  ]
+ },
+ "together: A: rounding, 50 Hz, 3.43 N m": {
+  "setting": {
+   "ticks": true,
+   "hz": 50,
+   "torque": 3.43
+  },
+  "runs": 14,
+  "falls": 0,
+  "speed_error": 0.029,
+  "turn_error": 0.191,
+  "drift": 0.044,
+  "at_limit": 0.116,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0,
+    "yaw": -0.0005,
+    "at_limit": 0.001
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0,
+    "yaw": -0.0001,
+    "at_limit": 0.0
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1314,
+    "yaw": 0.0047,
+    "at_limit": 0.164
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1336,
+    "yaw": 0.0749,
+    "at_limit": 0.163
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.2127,
+    "yaw": 0.0497,
+    "at_limit": 0.204
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.2129,
+    "yaw": 0.0532,
+    "at_limit": 0.203
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.064,
+    "yaw": 0.0765,
+    "at_limit": 0.082
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0637,
+    "yaw": 0.0749,
+    "at_limit": 0.082
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0047,
+    "yaw": 0.0632,
+    "at_limit": 0.099
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.004,
+    "yaw": -0.0389,
+    "at_limit": 0.104
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0058,
+    "yaw": 0.2926,
+    "at_limit": 0.104
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0064,
+    "yaw": 0.2691,
+    "at_limit": 0.103
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1268,
+    "yaw": 0.249,
+    "at_limit": 0.16
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1257,
+    "yaw": 0.2272,
+    "at_limit": 0.159
+   }
+  ]
+ },
+ "together: B: A, 10 ms delay, readings 20 ms old, IMU noise, 2.45 kg": {
+  "setting": {
+   "ticks": true,
+   "hz": 50,
+   "torque": 3.43,
+   "delay": 10,
+   "readings": "slow",
+   "imu": 1,
+   "mass": 2.45
+  },
+  "runs": 14,
+  "falls": 7,
+  "speed_error": 0.08,
+  "turn_error": 0.194,
+  "drift": 0.035,
+  "at_limit": 0.34,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0062,
+    "yaw": -0.0335,
+    "at_limit": 0.163
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.0042,
+    "yaw": -0.0102,
+    "at_limit": 0.154
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0685,
+    "yaw": -0.0245,
+    "at_limit": 0.422
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": 1.38
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": 8.64
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": 1.43
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": 5.79
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": 2.37
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0137,
+    "yaw": -0.0364,
+    "at_limit": 0.408
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0313,
+    "yaw": 0.0699,
+    "at_limit": 0.395
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0084,
+    "yaw": 0.231,
+    "at_limit": 0.409
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": 2.53
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0724,
+    "yaw": 0.2809,
+    "at_limit": 0.43
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": 1.28
+   }
+  ]
+ },
+ "together: B with servo inertia 0.02": {
+  "setting": {
+   "ticks": true,
+   "hz": 50,
+   "torque": 3.43,
+   "delay": 10,
+   "readings": "slow",
+   "imu": 1,
+   "mass": 2.45,
+   "armature": 0.02
+  },
+  "runs": 14,
+  "falls": 14,
+  "speed_error": null,
+  "turn_error": null,
+  "drift": null,
+  "at_limit": null,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": 2.22
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": 1.34
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": 1.29
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": 1.42
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": 1.64
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": 1.39
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": 1.18
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": 1.54
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": 1.22
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": 1.4
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": 1.33
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": 2.62
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": 1.19
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": 1.18
+   }
+  ]
+ },
+ "together: C: B, but one leg read every 20 ms": {
+  "setting": {
+   "ticks": true,
+   "hz": 50,
+   "torque": 3.43,
+   "delay": 10,
+   "readings": "legs",
+   "imu": 1,
+   "mass": 2.45
+  },
+  "runs": 14,
+  "falls": 0,
+  "speed_error": 0.043,
+  "turn_error": 0.119,
+  "drift": 0.027,
+  "at_limit": 0.264,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.0005,
+    "yaw": 0.0071,
+    "at_limit": 0.033
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0001,
+    "yaw": 0.0069,
+    "at_limit": 0.022
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1087,
+    "yaw": 0.0404,
+    "at_limit": 0.351
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1109,
+    "yaw": 0.0838,
+    "at_limit": 0.33
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1874,
+    "yaw": 0.0475,
+    "at_limit": 0.372
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1814,
+    "yaw": 0.0612,
+    "at_limit": 0.352
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0757,
+    "yaw": -0.0094,
+    "at_limit": 0.248
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0707,
+    "yaw": -0.0007,
+    "at_limit": 0.238
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0105,
+    "yaw": 0.007,
+    "at_limit": 0.268
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0099,
+    "yaw": -0.0046,
+    "at_limit": 0.261
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": null,
+    "vx": -0.0081,
+    "yaw": 0.3187,
+    "at_limit": 0.262
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": null,
+    "vx": -0.0082,
+    "yaw": 0.3399,
+    "at_limit": 0.284
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": null,
+    "vx": 0.1013,
+    "yaw": 0.3497,
+    "at_limit": 0.334
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": null,
+    "vx": 0.1175,
+    "yaw": 0.3151,
+    "at_limit": 0.338
+   }
+  ]
+ },
+ "together: C with servo inertia 0.02": {
+  "setting": {
+   "ticks": true,
+   "hz": 50,
+   "torque": 3.43,
+   "delay": 10,
+   "readings": "legs",
+   "imu": 1,
+   "mass": 2.45,
+   "armature": 0.02
+  },
+  "runs": 14,
+  "falls": 14,
+  "speed_error": null,
+  "turn_error": null,
+  "drift": null,
+  "at_limit": null,
+  "trials": [
+   {
+    "command": "stand",
+    "seed": 1,
+    "fell": 2.35
+   },
+   {
+    "command": "stand",
+    "seed": 2,
+    "fell": 9.44
+   },
+   {
+    "command": "forward",
+    "seed": 1,
+    "fell": 6.53
+   },
+   {
+    "command": "forward",
+    "seed": 2,
+    "fell": 6.61
+   },
+   {
+    "command": "fast",
+    "seed": 1,
+    "fell": 2.56
+   },
+   {
+    "command": "fast",
+    "seed": 2,
+    "fell": 2.85
+   },
+   {
+    "command": "back",
+    "seed": 1,
+    "fell": 2.41
+   },
+   {
+    "command": "back",
+    "seed": 2,
+    "fell": 5.41
+   },
+   {
+    "command": "left",
+    "seed": 1,
+    "fell": 2.82
+   },
+   {
+    "command": "left",
+    "seed": 2,
+    "fell": 2.15
+   },
+   {
+    "command": "turn",
+    "seed": 1,
+    "fell": 2.4
+   },
+   {
+    "command": "turn",
+    "seed": 2,
+    "fell": 3.01
+   },
+   {
+    "command": "forward and turn",
+    "seed": 1,
+    "fell": 3.27
+   },
+   {
+    "command": "forward and turn",
+    "seed": 2,
+    "fell": 1.28
+   }
+  ]
+ }
+}

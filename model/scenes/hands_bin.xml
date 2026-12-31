@@ -1,0 +1,33 @@
+<!-- Copyright 2026 Indian School of Space and Robotics (ISSR), CC BY 4.0. -->
+<!-- The robot at a table, and a yellow bin, 90 mm high, somewhere on the floor. Load it with issr_ainex.arms.hand_model. -->
+<mujoco model="issr_ainex_hands_bin">
+  <include file="../scene.xml"/>
+  <option impratio="10"/>
+  <asset>
+    <material name="table" rgba="0.62 0.56 0.48 1"/>
+  </asset>
+  <default>
+    <default class="block">
+      <geom type="box" size="0.015 0.015 0.015" mass="0.020" friction="0.8 0.01 0.0005" condim="4" solref="0.006 1" contype="1" conaffinity="1"/>
+    </default>
+    <default class="bin">
+      <geom type="box" contype="1" conaffinity="1" rgba="0.90 0.72 0.05 1" friction="0.6 0.005 0.0001"/>
+    </default>
+  </default>
+  <worldbody>
+    <geom name="table" type="box" pos="0.19 0 0.120" size="0.105 0.24 0.005" material="table" contype="1" conaffinity="1" friction="0.6 0.005 0.0001"/>
+    <geom type="box" pos="0.27 0.21 0.0575" size="0.012 0.012 0.0575" material="table" contype="1" conaffinity="1"/>
+    <geom type="box" pos="0.27 -0.21 0.0575" size="0.012 0.012 0.0575" material="table" contype="1" conaffinity="1"/>
+    <body name="bin" mocap="true" pos="-0.6 0.6 0">
+      <geom class="bin" name="bin" pos="0 0 0.002" size="0.045 0.045 0.002"/>
+      <geom class="bin" pos="0.044 0 0.045" size="0.002 0.045 0.045"/>
+      <geom class="bin" pos="-0.044 0 0.045" size="0.002 0.045 0.045"/>
+      <geom class="bin" pos="0 0.044 0.045" size="0.045 0.002 0.045"/>
+      <geom class="bin" pos="0 -0.044 0.045" size="0.045 0.002 0.045"/>
+    </body>
+    <body name="block_red" pos="0.12 -0.03 0.1402">
+      <freejoint name="block_red"/>
+      <geom name="block_red" class="block" rgba="0.80 0.10 0.10 1"/>
+    </body>
+  </worldbody>
+</mujoco>

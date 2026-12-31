@@ -1,0 +1,119 @@
+{
+ "seed": 5,
+ "test": {
+  "candidate 1": {
+   "trials": 20,
+   "falls": 0,
+   "commanded": 0.15,
+   "speed_mean": 0.253,
+   "speed_min": 0.25,
+   "speed_max": 0.255,
+   "worst_tilt_deg": 8.5,
+   "step_length": 0.03,
+   "period": 0.4,
+   "lift": 0.02,
+   "sway": 0.01,
+   "drop": 0.035
+  },
+  "candidate 2": {
+   "trials": 20,
+   "falls": 2,
+   "commanded": 0.15,
+   "speed_mean": 0.225,
+   "speed_min": 0.224,
+   "speed_max": 0.229,
+   "worst_tilt_deg": 46.5,
+   "step_length": 0.06,
+   "period": 0.8,
+   "lift": 0.01,
+   "sway": 0.03,
+   "drop": 0.02
+  },
+  "candidate 3": {
+   "trials": 20,
+   "falls": 0,
+   "commanded": 0.15,
+   "speed_mean": 0.209,
+   "speed_min": 0.191,
+   "speed_max": 0.233,
+   "worst_tilt_deg": 16.1,
+   "step_length": 0.06,
+   "period": 0.8,
+   "lift": 0.02,
+   "sway": 0.02,
+   "drop": 0.035
+  },
+  "candidate 4": {
+   "trials": 20,
+   "falls": 0,
+   "commanded": 0.125,
+   "speed_mean": 0.187,
+   "speed_min": 0.179,
+   "speed_max": 0.189,
+   "worst_tilt_deg": 6.1,
+   "step_length": 0.05,
+   "period": 0.8,
+   "lift": 0.01,
+   "sway": 0.03,
+   "drop": 0.035
+  },
+  "candidate 5": {
+   "trials": 20,
+   "falls": 0,
+   "commanded": 0.1,
+   "speed_mean": 0.167,
+   "speed_min": 0.166,
+   "speed_max": 0.168,
+   "worst_tilt_deg": 3.2,
+   "step_length": 0.03,
+   "period": 0.6,
+   "lift": 0.01,
+   "sway": 0.02,
+   "drop": 0.035
+  },
+  "hiwonder numbers": {
+   "trials": 20,
+   "falls": 0,
+   "commanded": 0.0267,
+   "speed_mean": 0.026,
+   "speed_min": 0.026,
+   "speed_max": 0.027,
+   "worst_tilt_deg": 15.6,
+   "step_length": 0.02,
+   "period": 1.5,
+   "lift": 0.015,
+   "sway": 0.035,
+   "drop": 0.025
+  },
+  "policy": {
+   "trials": 20,
+   "falls": 0,
+   "commanded": 0.25,
+   "speed_mean": 0.212,
+   "speed_min": 0.212,
+   "speed_max": 0.214,
+   "worst_tilt_deg": 0.9
+  }
+ },
+ "grid": {
+  "gaits": 75,
+  "fell": 18
+ },
+ "refine": {
+  "gaits": 60,
+  "fell": 15
+ },
+ "torque_3.43_Nm": {
+  "chosen gait": {
+   "trials": 6,
+   "falls": 0,
+   "speed_mean": 0.238
+  },
+  "policy": {
+   "trials": 6,
+   "falls": 0,
+   "speed_mean": 0.214
+  }
+ },
+ "chosen": "candidate 1"
+}

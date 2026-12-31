@@ -1,0 +1,34 @@
+<!-- Copyright 2026 Indian School of Space and Robotics (ISSR), CC BY 4.0. -->
+<!-- The robot at a table, 125 mm high, with a block and a tray. Load it with issr_ainex.arms.hand_model. -->
+<mujoco model="issr_ainex_hands_table">
+  <include file="../scene.xml"/>
+  <option impratio="10"/>
+  <asset>
+    <material name="table" rgba="0.62 0.56 0.48 1"/>
+    <material name="tray" rgba="0.35 0.38 0.43 1"/>
+  </asset>
+  <default>
+    <default class="block">
+      <geom type="box" size="0.015 0.015 0.015" mass="0.020" friction="0.8 0.01 0.0005" condim="4" solref="0.006 1" contype="1" conaffinity="1"/>
+    </default>
+    <default class="tray">
+      <geom type="box" contype="1" conaffinity="1" material="tray" friction="0.6 0.005 0.0001"/>
+    </default>
+  </default>
+  <worldbody>
+    <geom name="table" type="box" pos="0.19 0 0.120" size="0.105 0.24 0.005" material="table" contype="1" conaffinity="1" friction="0.6 0.005 0.0001"/>
+    <geom type="box" pos="0.27 0.21 0.0575" size="0.012 0.012 0.0575" material="table" contype="1" conaffinity="1"/>
+    <geom type="box" pos="0.27 -0.21 0.0575" size="0.012 0.012 0.0575" material="table" contype="1" conaffinity="1"/>
+    <body name="tray_right" pos="0.115 -0.133 0.125">
+      <geom name="tray_right" class="tray" pos="0 0 0.001" size="0.032 0.034 0.001"/>
+      <geom class="tray" pos="0.031 0 0.003" size="0.001 0.034 0.003"/>
+      <geom class="tray" pos="-0.031 0 0.003" size="0.001 0.034 0.003"/>
+      <geom class="tray" pos="0 0.033 0.003" size="0.032 0.001 0.003"/>
+      <geom class="tray" pos="0 -0.033 0.003" size="0.032 0.001 0.003"/>
+    </body>
+    <body name="block_red" pos="0.12 -0.03 0.1402">
+      <freejoint name="block_red"/>
+      <geom name="block_red" class="block" rgba="0.80 0.10 0.10 1"/>
+    </body>
+  </worldbody>
+</mujoco>

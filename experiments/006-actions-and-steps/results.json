@@ -1,0 +1,49 @@
+{
+ "seed": 6,
+ "actions": {
+  "wave": {
+   "trials": 10,
+   "falls": 0,
+   "seconds": 4.8,
+   "worst_foot_slide_mm": 5.6
+  },
+  "bow": {
+   "trials": 10,
+   "falls": 0,
+   "seconds": 4.0,
+   "worst_foot_slide_mm": 5.2
+  },
+  "squat": {
+   "trials": 10,
+   "falls": 0,
+   "seconds": 7.4,
+   "worst_foot_slide_mm": 5.1
+  },
+  "dance": {
+   "trials": 10,
+   "falls": 0,
+   "seconds": 9.4,
+   "worst_foot_slide_mm": 5.2
+  }
+ },
+ "step": {
+  "highest_mm": 25,
+  "passed": {
+   "10": "5 of 5",
+   "15": "5 of 5",
+   "20": "5 of 5",
+   "25": "5 of 5",
+   "30": "4 of 5",
+   "35": "0 of 5"
+  }
+ },
+ "hurdle": {
+  "highest_mm": 15,
+  "passed": {
+   "10": "5 of 5",
+   "15": "5 of 5",
+   "20": "0 of 5",
+   "25": "0 of 5"
+  }
+ }
+}

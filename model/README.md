@@ -40,5 +40,9 @@ Push recovery is measured in [experiment 001](../experiments/001-standing-push/)
 
 ## Contact and next steps
 
-Contact is computed between the robot and the floor. Self-collision, servo values measured on a
-physical AiNex and a walking policy are planned.
+Contact is computed between the robot and the floor. Self-collision and servo values measured on a
+physical AiNex are planned.
+
+**Walking uses other leg settings.** `issr_ainex.SimRobot` sets the legs to what the walking policy was trained with: torque limit
+4 Nm, gain 30, damping 1, armature 0.1 kg·m². Load `ainex.xml` alone with a walking policy and expect falls: at armature 0.004
+12 of 14 walks fell ([experiment 003](../experiments/003-sim-to-robot/)).

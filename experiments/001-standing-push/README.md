@@ -1,4 +1,8 @@
-# 001: Standing push test
+# 001: How hard a push can it take standing still?
+
+[![How hard a push can it take standing still?](../../docs/images/experiments/001.jpg)](film.mp4)
+
+Click the picture for the film.
 
 **Authors:** Indian School of Space and Robotics (ISSR)
 
@@ -11,6 +15,10 @@
 How large a short push does the robot survive while its servos hold the standing pose,
 with no balance feedback?
 
+## Answer
+
+A 0.1 s push of 9 N from the front, 12 N from behind or 13.5 N from the side. Half a newton more and it falls. That is with the servos only holding a pose, without any balancing.
+
 ## Method
 
 The robot stands for 1 s. A horizontal force then acts on the body for 0.1 s, and the run
@@ -21,6 +29,7 @@ continues to 4 s. The robot has fallen if the body tilts more than 45°. The for
 
     python experiments/001-standing-push/run.py
     python experiments/001-standing-push/video.py
+    python experiments/001-standing-push/film.py
 
 The first command writes [`results.json`](results.json), the second the video. The simulation has no random input.
 
@@ -37,5 +46,5 @@ This is the baseline for balance controllers on this model.
 
 ## How to cite
 
-    Indian School of Space and Robotics (ISSR). Standing push test. ISSR AiNex, experiment 001, 2026.
+    Indian School of Space and Robotics (ISSR). How hard a push can it take standing still? ISSR AiNex, experiment 001, 2026.
     https://github.com/issr-labs/ISSR-AiNex-Hiwonder/tree/main/experiments/001-standing-push

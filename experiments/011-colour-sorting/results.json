@@ -1,0 +1,16 @@
+{
+ "mujoco": "3.14.0",
+ "seed": 2,
+ "blocks": 30,
+ "on_right_tray": 30,
+ "on_right_tray_first_try": 30,
+ "colour_named_correctly": 30,
+ "rounds": 10,
+ "rounds_with_all_three_right": 10,
+ "by_colour": {
+  "red": 10,
+  "green": 10,
+  "blue": 10
+ },
+ "failures": {}
+}

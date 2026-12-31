@@ -11,3 +11,15 @@ come from the ainex_description package of https://github.com/Hiwonder/ainex
 (commit 3a5149ac39bc0da1f0e3489c33b8b0840319c119). Copyright Hiwonder. The repository is licensed MIT
 (model/LICENSE-HIWONDER); the package.xml of ainex_description declares BSD.
 "Hiwonder" and "AiNex" belong to their owner. ISSR is not affiliated with Hiwonder.
+
+third_party/ainexgym/ holds the walking policy weights of https://github.com/JerryPlain/AiNexGym
+(commit 7d9bc5e55e7fc697d624f9ede7dc1fc912f272a7), Apache-2.0, converted to NumPy by ISSR.
+issr_ainex/policy.py follows its observation and gains.
+
+issr_ainex/servos.py takes the servo IDs, zero positions and directions from Hiwonder/ainex (MIT),
+ainex_kinematics/config/servo_controller.yaml. issr_ainex/real.py follows the packet format of its
+ros_robot_controller_sdk.py, and issr_ainex/vision.py the picture size and line bands of its example nodes.
+experiments/002-urdf-to-mujoco/ainex.urdf is its robot description, expanded with xacro.
+
+The servo directions in issr_ainex/servos.py were checked against action files recorded on an AiNex in
+https://github.com/jhanhrndz/ainex-voice-ai (MIT, commit 2769800a). No file of it is included.

@@ -1,0 +1,266 @@
+[
+ {
+  "servo": "Listed servo",
+  "torque_nm": 3.43,
+  "speed_rad_s": 5.24,
+  "inertia_kg_m2": 0.01,
+  "aim": "any landing",
+  "jumps_tried": 816,
+  "foot_height_mm_10_50_90": [
+   28.7,
+   31.1,
+   33.9
+  ],
+  "air_ms_10_50_90": [
+   128.0,
+   136.0,
+   142.0
+  ],
+  "takeoff_speed_m_s": 0.35,
+  "left_the_floor": 100,
+  "stands_after": 100,
+  "trials": 100
+ },
+ {
+  "servo": "Listed servo",
+  "torque_nm": 3.43,
+  "speed_rad_s": 5.24,
+  "inertia_kg_m2": 0.01,
+  "aim": "must stay standing",
+  "jumps_tried": 624,
+  "foot_height_mm_10_50_90": [
+   28.7,
+   31.1,
+   33.9
+  ],
+  "air_ms_10_50_90": [
+   128.0,
+   136.0,
+   142.0
+  ],
+  "takeoff_speed_m_s": 0.35,
+  "left_the_floor": 100,
+  "stands_after": 100,
+  "trials": 100
+ },
+ {
+  "servo": "Listed servo, inertia 0.004",
+  "torque_nm": 3.43,
+  "speed_rad_s": 5.24,
+  "inertia_kg_m2": 0.004,
+  "aim": "any landing",
+  "jumps_tried": 720,
+  "foot_height_mm_10_50_90": [
+   35.3,
+   38.0,
+   40.9
+  ],
+  "air_ms_10_50_90": [
+   144.0,
+   146.0,
+   150.0
+  ],
+  "takeoff_speed_m_s": 0.46,
+  "left_the_floor": 100,
+  "stands_after": 0,
+  "trials": 100
+ },
+ {
+  "servo": "Listed servo, inertia 0.004",
+  "torque_nm": 3.43,
+  "speed_rad_s": 5.24,
+  "inertia_kg_m2": 0.004,
+  "aim": "must stay standing",
+  "jumps_tried": 624,
+  "foot_height_mm_10_50_90": [
+   33.7,
+   35.9,
+   38.6
+  ],
+  "air_ms_10_50_90": [
+   138.0,
+   144.0,
+   154.0
+  ],
+  "takeoff_speed_m_s": 0.42,
+  "left_the_floor": 100,
+  "stands_after": 100,
+  "trials": 100
+ },
+ {
+  "servo": "Listed servo, inertia 0.1",
+  "torque_nm": 3.43,
+  "speed_rad_s": 5.24,
+  "inertia_kg_m2": 0.1,
+  "aim": "any landing",
+  "jumps_tried": 384,
+  "foot_height_mm_10_50_90": [
+   6.6,
+   8.1,
+   9.3
+  ],
+  "air_ms_10_50_90": [
+   125.8,
+   134.0,
+   140.0
+  ],
+  "takeoff_speed_m_s": 0.09,
+  "left_the_floor": 100,
+  "stands_after": 0,
+  "trials": 100
+ },
+ {
+  "servo": "Listed servo, inertia 0.1",
+  "torque_nm": 3.43,
+  "speed_rad_s": 5.24,
+  "inertia_kg_m2": 0.1,
+  "aim": "must stay standing",
+  "jumps_tried": 336,
+  "foot_height_mm_10_50_90": [
+   0.0,
+   0.0,
+   2.0
+  ],
+  "air_ms_10_50_90": [
+   0.0,
+   0.0,
+   48.0
+  ],
+  "takeoff_speed_m_s": 0.0,
+  "left_the_floor": 11,
+  "stands_after": 92,
+  "trials": 100
+ },
+ {
+  "servo": "Twice the speed",
+  "torque_nm": 3.43,
+  "speed_rad_s": 10.47,
+  "inertia_kg_m2": 0.01,
+  "aim": "any landing",
+  "jumps_tried": 432,
+  "foot_height_mm_10_50_90": [
+   63.0,
+   68.5,
+   75.1
+  ],
+  "air_ms_10_50_90": [
+   180.0,
+   183.0,
+   186.0
+  ],
+  "takeoff_speed_m_s": 0.61,
+  "left_the_floor": 100,
+  "stands_after": 100,
+  "trials": 100
+ },
+ {
+  "servo": "Twice the speed",
+  "torque_nm": 3.43,
+  "speed_rad_s": 10.47,
+  "inertia_kg_m2": 0.01,
+  "aim": "must stay standing",
+  "jumps_tried": 336,
+  "foot_height_mm_10_50_90": [
+   64.0,
+   67.4,
+   72.5
+  ],
+  "air_ms_10_50_90": [
+   164.0,
+   168.0,
+   172.0
+  ],
+  "takeoff_speed_m_s": 0.53,
+  "left_the_floor": 100,
+  "stands_after": 100,
+  "trials": 100
+ },
+ {
+  "servo": "Twice the torque",
+  "torque_nm": 6.86,
+  "speed_rad_s": 5.24,
+  "inertia_kg_m2": 0.01,
+  "aim": "any landing",
+  "jumps_tried": 432,
+  "foot_height_mm_10_50_90": [
+   37.0,
+   39.1,
+   41.8
+  ],
+  "air_ms_10_50_90": [
+   144.0,
+   149.0,
+   154.0
+  ],
+  "takeoff_speed_m_s": 0.52,
+  "left_the_floor": 100,
+  "stands_after": 0,
+  "trials": 100
+ },
+ {
+  "servo": "Twice the torque",
+  "torque_nm": 6.86,
+  "speed_rad_s": 5.24,
+  "inertia_kg_m2": 0.01,
+  "aim": "must stay standing",
+  "jumps_tried": 384,
+  "foot_height_mm_10_50_90": [
+   36.3,
+   38.9,
+   42.0
+  ],
+  "air_ms_10_50_90": [
+   148.0,
+   156.0,
+   166.0
+  ],
+  "takeoff_speed_m_s": 0.48,
+  "left_the_floor": 100,
+  "stands_after": 100,
+  "trials": 100
+ },
+ {
+  "servo": "Twice both",
+  "torque_nm": 6.86,
+  "speed_rad_s": 10.47,
+  "inertia_kg_m2": 0.01,
+  "aim": "any landing",
+  "jumps_tried": 432,
+  "foot_height_mm_10_50_90": [
+   75.1,
+   81.8,
+   85.9
+  ],
+  "air_ms_10_50_90": [
+   166.0,
+   174.0,
+   182.0
+  ],
+  "takeoff_speed_m_s": 0.8,
+  "left_the_floor": 100,
+  "stands_after": 0,
+  "trials": 100
+ },
+ {
+  "servo": "Twice both",
+  "torque_nm": 6.86,
+  "speed_rad_s": 10.47,
+  "inertia_kg_m2": 0.01,
+  "aim": "must stay standing",
+  "jumps_tried": 336,
+  "foot_height_mm_10_50_90": [
+   62.2,
+   66.3,
+   70.4
+  ],
+  "air_ms_10_50_90": [
+   192.0,
+   196.0,
+   198.0
+  ],
+  "takeoff_speed_m_s": 0.76,
+  "left_the_floor": 100,
+  "stands_after": 100,
+  "trials": 100
+ }
+]

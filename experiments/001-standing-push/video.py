@@ -10,6 +10,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 import issr_ainex  # noqa: E402
+from issr_ainex.film import floor_logo, logo, stage  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
 WIDTH, HEIGHT, FPS = 420, 420, 20
@@ -22,6 +23,8 @@ def film(force, title):
     camera = mujoco.MjvCamera()
     camera.lookat[:] = [-0.07, 0, 0.17]
     camera.distance, camera.azimuth, camera.elevation = 0.95, 90, -8
+    stage(model, camera.azimuth)
+    floor_logo(model, camera.azimuth, at=(-0.07, -0.18), width=0.5)
     font = ImageFont.load_default(size=24)
     frames, fallen = [], False
     with mujoco.Renderer(model, height=HEIGHT, width=WIDTH) as renderer:
@@ -49,11 +52,12 @@ def main():
     survived = json.loads((HERE / 'results.json').read_text(encoding='utf-8'))
     force = survived['survives_newtons']['front']
     falls = force + survived['step_newtons']
-    frames = []
+    frames, plate = [], logo(176)
     for left, right in zip(film(force, f'{force:.1f} N from the front'), film(falls, f'{falls:.1f} N from the front')):
         pair = Image.new('RGB', (2 * WIDTH + 4, HEIGHT), 'white')
         pair.paste(left, (0, 0))
         pair.paste(right, (WIDTH + 4, 0))
+        pair.paste(plate, (pair.width - plate.width - 8, 8))
         frames.append(pair.quantize(colors=128, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE))
     durations = [1000 // FPS] * (len(frames) - 1) + [1500]
     frames[0].save(HERE / 'push.gif', save_all=True, append_images=frames[1:], duration=durations, loop=0, optimize=True)

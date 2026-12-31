@@ -1,0 +1,210 @@
+[
+ {
+  "joint": "none",
+  "failure": "none",
+  "then": "walk on",
+  "trials": 20,
+  "falls": 0,
+  "fell_after_s_median": null
+ },
+ {
+  "joint": "none",
+  "failure": "none",
+  "then": "stop",
+  "trials": 20,
+  "falls": 0,
+  "fell_after_s_median": null
+ },
+ {
+  "joint": "hip_yaw",
+  "failure": "limp",
+  "then": "walk on",
+  "trials": 20,
+  "falls": 0,
+  "fell_after_s_median": null
+ },
+ {
+  "joint": "hip_yaw",
+  "failure": "limp",
+  "then": "stop",
+  "trials": 20,
+  "falls": 0,
+  "fell_after_s_median": null
+ },
+ {
+  "joint": "hip_yaw",
+  "failure": "stuck",
+  "then": "walk on",
+  "trials": 20,
+  "falls": 0,
+  "fell_after_s_median": null
+ },
+ {
+  "joint": "hip_yaw",
+  "failure": "stuck",
+  "then": "stop",
+  "trials": 20,
+  "falls": 0,
+  "fell_after_s_median": null
+ },
+ {
+  "joint": "hip_roll",
+  "failure": "limp",
+  "then": "walk on",
+  "trials": 20,
+  "falls": 20,
+  "fell_after_s_median": 1.38
+ },
+ {
+  "joint": "hip_roll",
+  "failure": "limp",
+  "then": "stop",
+  "trials": 20,
+  "falls": 4,
+  "fell_after_s_median": 1.8
+ },
+ {
+  "joint": "hip_roll",
+  "failure": "stuck",
+  "then": "walk on",
+  "trials": 20,
+  "falls": 0,
+  "fell_after_s_median": null
+ },
+ {
+  "joint": "hip_roll",
+  "failure": "stuck",
+  "then": "stop",
+  "trials": 20,
+  "falls": 0,
+  "fell_after_s_median": null
+ },
+ {
+  "joint": "hip_pitch",
+  "failure": "limp",
+  "then": "walk on",
+  "trials": 20,
+  "falls": 13,
+  "fell_after_s_median": 1.94
+ },
+ {
+  "joint": "hip_pitch",
+  "failure": "limp",
+  "then": "stop",
+  "trials": 20,
+  "falls": 4,
+  "fell_after_s_median": 0.85
+ },
+ {
+  "joint": "hip_pitch",
+  "failure": "stuck",
+  "then": "walk on",
+  "trials": 20,
+  "falls": 3,
+  "fell_after_s_median": 0.9
+ },
+ {
+  "joint": "hip_pitch",
+  "failure": "stuck",
+  "then": "stop",
+  "trials": 20,
+  "falls": 0,
+  "fell_after_s_median": null
+ },
+ {
+  "joint": "knee",
+  "failure": "limp",
+  "then": "walk on",
+  "trials": 20,
+  "falls": 20,
+  "fell_after_s_median": 1.19
+ },
+ {
+  "joint": "knee",
+  "failure": "limp",
+  "then": "stop",
+  "trials": 20,
+  "falls": 8,
+  "fell_after_s_median": 1.1
+ },
+ {
+  "joint": "knee",
+  "failure": "stuck",
+  "then": "walk on",
+  "trials": 20,
+  "falls": 6,
+  "fell_after_s_median": 1.04
+ },
+ {
+  "joint": "knee",
+  "failure": "stuck",
+  "then": "stop",
+  "trials": 20,
+  "falls": 2,
+  "fell_after_s_median": 0.63
+ },
+ {
+  "joint": "ank_pitch",
+  "failure": "limp",
+  "then": "walk on",
+  "trials": 20,
+  "falls": 20,
+  "fell_after_s_median": 1.33
+ },
+ {
+  "joint": "ank_pitch",
+  "failure": "limp",
+  "then": "stop",
+  "trials": 20,
+  "falls": 6,
+  "fell_after_s_median": 1.15
+ },
+ {
+  "joint": "ank_pitch",
+  "failure": "stuck",
+  "then": "walk on",
+  "trials": 20,
+  "falls": 2,
+  "fell_after_s_median": 2.8
+ },
+ {
+  "joint": "ank_pitch",
+  "failure": "stuck",
+  "then": "stop",
+  "trials": 20,
+  "falls": 0,
+  "fell_after_s_median": null
+ },
+ {
+  "joint": "ank_roll",
+  "failure": "limp",
+  "then": "walk on",
+  "trials": 20,
+  "falls": 16,
+  "fell_after_s_median": 2.59
+ },
+ {
+  "joint": "ank_roll",
+  "failure": "limp",
+  "then": "stop",
+  "trials": 20,
+  "falls": 7,
+  "fell_after_s_median": 1.68
+ },
+ {
+  "joint": "ank_roll",
+  "failure": "stuck",
+  "then": "walk on",
+  "trials": 20,
+  "falls": 0,
+  "fell_after_s_median": null
+ },
+ {
+  "joint": "ank_roll",
+  "failure": "stuck",
+  "then": "stop",
+  "trials": 20,
+  "falls": 0,
+  "fell_after_s_median": null
+ }
+]
